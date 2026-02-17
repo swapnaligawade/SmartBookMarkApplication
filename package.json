@@ -1,0 +1,32 @@
+{
+  "name": "smart-bookmark-app",
+  "version": "1.0.0",
+  "description": "A real-time bookmark management app with Google OAuth",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next": "^15.1.6",
+    "@supabase/supabase-js": "^2.45.0",
+    "lucide-react": "^0.447.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "@types/node": "^20.14.14",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.0",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.1.6",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.14"
+  }
+}
